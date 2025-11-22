@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import  url("components/container.css");
+
+@import url("components/avatar.css");
+
+@import url("components/button.css");
+
+@import url("components/banner.css");
+
+@import url("components/card.css");
+
+@import url("components/car.css");
+
+@import url("components/content.css");
+
+@import url("components/cards.css");
+
+
+
+
+
+body {
+		
+		font-family: "Public Sans", sans-serif;
+		font-size: 18px;
+		width: 100%;
+		margin:0px;			}	
+
+
+	h1, h2, h3{
+		font-family: "PT Serif", serif;
+		font-weight: bold;}
+
+
+	a{
+		text-decoration: none;}
+
+
+
+
+
+
